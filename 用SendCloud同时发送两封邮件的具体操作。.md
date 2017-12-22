@@ -17,7 +17,7 @@ https://github.com/zoemorgan0516/websites/commit/ce0a9483d494f2f6e75fe700bdbbc7d
 
 备注：途中报不能用同一个端口打开两个邮件，解决方法就是添加2个端口。
 
-### 4.用send_cloud 发邮件，一直报一个501 Command parsing failed的错误。
+### 4.解决用send_cloud 发邮件，一直报一个501 Command parsing failed的错误。
    https://github.com/zoemorgan0516/websites/commit/2449deffedaca4c0b3d2d970f9d33aee6e8caf8f
    git commit -m "use send cloud to send two email"
    https://github.com/zoemorgan0516/websites/commit/e44e73008687fab9869a5f3b266860fbfd9215fe
